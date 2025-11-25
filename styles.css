@@ -1,0 +1,20 @@
+/* final styles matching your reference theme (dark blue card) */
+:root{--bg:#052046;--card:#0f3a63;--accent:#1e6fc0;--accent2:#0a4a74;--muted:rgba(255,255,255,0.75)}
+*{box-sizing:border-box;font-family:Inter,system-ui,Arial,Helvetica,sans-serif}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,#052046,#021428);color:#fff}
+.container{max-width:420px;margin:28px auto;padding:16px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:22px;box-shadow:0 12px 30px rgba(3,10,23,0.6);text-align:center}
+.logo{display:inline-block;background:#071a33;padding:8px 14px;border-radius:10px;margin-bottom:12px;color:#bfe1ff;font-weight:700}
+h1,h2{margin:10px 0}
+.form label{display:block;text-align:left;margin:12px 0;color:var(--muted);font-weight:600}
+.input{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:#fff;font-size:16px}
+.btn{display:block;width:100%;padding:12px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;font-weight:700;cursor:pointer;margin-top:12px}
+.big-btn{display:block;padding:12px;border-radius:10px;margin:8px 0;text-decoration:none;background:linear-gradient(90deg,#1a6fc0,#084d7d);color:#fff;font-weight:700}
+.card-preview{background:linear-gradient(180deg,#123a6a,#0b2a55);border-radius:12px;padding:16px;color:#fff;margin:18px 0;text-align:left}
+.preview-number{font-weight:700;letter-spacing:3px;font-size:18px}
+.preview-meta{display:flex;justify-content:space-between;color:rgba(255,255,255,0.7);margin-top:8px;font-weight:700}
+.missed-cta{display:block;background:#ffcc66;color:#05305f;padding:12px;border-radius:10px;text-decoration:none;font-weight:800;margin:12px 0}
+.missed-cta.alt{background:#2b9cd6;color:#fff}
+.lead{color:var(--muted);margin-bottom:12px}
+.small{font-size:13px;color:var(--muted);margin-top:8px}
+.footer-space{height:40px}
